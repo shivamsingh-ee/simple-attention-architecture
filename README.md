@@ -1,4 +1,4 @@
-# Simple Attention Architecture - Shivam Singh (draft for review)
+# Simple Attention Architecture - Shivam Singh
 
 ARCH Lab pre-interview task: scaled dot-product attention in SystemVerilog.
 Attention(Q,K,V) = softmax(QK^T / sqrt(dk)) V, with Q=XWq, K=XWk, V=XWv.
